@@ -1,0 +1,20 @@
+# AccuKnox Assignment: M Rakshita
+
+## Problem Statement 1
+
+| Folder | Task | How to run |
+|---|---|---|
+| task1_books | Fetch books from the Open Library API, store them in SQLite, and display them | `python books.py` |
+| task2_scores | Fetch student scores from a JSON API, calculate the average, draw a bar chart | `python scores.py` |
+| task3_users | Read users from a CSV file and insert them into SQLite | `python users.py` |
+
+Requirements: Python 3, `requests`, `matplotlib`
+
+## Assumptions
+- Task 1: used the Open Library search API (`q=python`, limit 20). Only the first author is stored. A missing author is saved as "Unknown", a missing year is left empty. The pair (title, author) must be unique, so re-running does not create duplicates.
+- Task 2: no public student-scores API exists, so I hosted `scores.json` in my own GitHub repo and fetch it with `requests`. The expected format is a list of objects with `name` and `score`. The chart is saved as `scores.png`.Data source: https://github.com/rakshita277/scores.json
+- Task 3: `users.csv` has the columns `name,email`. A row is valid only if the email contains `@`. Invalid rows are skipped and reported. The email must be unique, so duplicates are ignored.
+- If an API call fails or a file is missing, the script prints a message and exits.
+
+## Testing
+I ran each script twice and checked that the number of database rows did not change. I also tested the failure case by using a wrong URL and a wrong file name.

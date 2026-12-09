@@ -18,3 +18,13 @@ Requirements: Python 3, `requests`, `matplotlib`
 
 ## Testing
 I ran each script twice and checked that the number of database rows did not change. I also tested the failure case by using a wrong URL and a wrong file name.
+
+## Problem Statement 1: Tasks 4 and 5
+
+**Task 4: most complex Python code**
+- Resume Screening AI Agent: https://github.com/rakshita277/resume-screening-agent
+- Main logic: `src/scorer.py`; LLM step: `src/llm_reasoning.py`
+
+**Task 5: most complex database code**
+- Aurelia Jewellers: https://github.com/rakshita277/aurelia-jewellery
+- Schema: `server/db.js`; queries: `server/services/`

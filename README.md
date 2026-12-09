@@ -2,11 +2,11 @@
 
 ## Problem Statement 1
 
-| Folder | Task | How to run |
+| File | Task | How to run |
 |---|---|---|
-| task1_books | Fetch books from the Open Library API, store them in SQLite, and display them | `python books.py` |
-| task2_scores | Fetch student scores from a JSON API, calculate the average, draw a bar chart | `python scores.py` |
-| task3_users | Read users from a CSV file and insert them into SQLite | `python users.py` |
+| task1_books.py | Fetch books from the Open Library API, store them in SQLite, and display them | `python task1_books.py` |
+| task2_scores.py | Fetch student scores from a JSON API, calculate the average, draw a bar chart | `python task2_scores.py` |
+| task3_users.py | Read users from `users.csv` and insert them into SQLite | `python task3_users.py` |
 
 Requirements: Python 3, `requests`, `matplotlib`
 

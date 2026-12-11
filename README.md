@@ -22,9 +22,13 @@ I ran each script twice and checked that the number of database rows did not cha
 ## Problem Statement 1: Tasks 4 and 5
 
 **Task 4: most complex Python code**
-- Resume Screening AI Agent: https://github.com/rakshita277/resume-screening-agent
+- Resume Screening AI Agent: [resume-screening-agent](https://github.com/rakshita277/resume-screening-agent)
 - Main logic: `src/scorer.py`; LLM step: `src/llm_reasoning.py`
 
 **Task 5: most complex database code**
-- Aurelia Jewellers: https://github.com/rakshita277/aurelia-jewellery
+- Aurelia Jewellery: [aurelia-jewellery](https://github.com/rakshita277/aurelia-jewellery)
 - Schema: `server/db.js`; queries: `server/services/`
+
+- **Assignment answers:** [M Rakshita - AccuKnox Assignment (PDF)](M%20Rakshita%20-%20AccuKnox%20Assignment.pdf)
+
+**Live demo (Aurelia Jewellery):** [aurelia-jewellery-1-w4sw.onrender.com](https://aurelia-jewellery-1-w4sw.onrender.com/)
